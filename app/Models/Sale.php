@@ -12,6 +12,7 @@ class Sale extends Model
         'shop_id',
         'invoice_number',
         'customer_name',
+        'customer_id',
         'total_amount',
         'paid_amount',
         'remaining_amount',
